@@ -1,0 +1,6 @@
+interface:
+  display_name: "MCSManager Panel"
+  short_description: "Manage MCSManager panels from Codex"
+  default_prompt: "Use $mcsm-panel to inspect my MCSManager panel and summarize instance health."
+policy:
+  allow_implicit_invocation: true
